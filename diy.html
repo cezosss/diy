@@ -1,0 +1,434 @@
+<!DOCTYPE HTML>
+<html><head><meta http-equiv="Content-Type" content="text/html; charset=utf-8"><title>DIY</title><style type="text/css">
+body,ul,li,span,div,input,iframe{margin:0px;padding:0px;}
+body,input{font-family:"Courier New","Courier New";font-size:12px;}
+li{list-style:none;}
+ul{display:flex;}
+input,iframe{outline:none;border:none;}
+iframe,object{margin-bottom:-3px;}
+.dd0:hover div.dd1,.dd0:hover span.ss6{display:inline;}
+.xxk,.xxi,.wbb,.wb1{display:inline-block;}
+.dd1,.ss2,.ss3,.ss4,.ss5,#ia1{z-index:1;}
+#sg0,#ia0{z-index:2}
+#wet{z-index:0;position:relative;}
+#qwe{z-index:3}
+.ss2,.ss3,.ss4,.ss5,.dji,.xxi{text-align:center;}
+.ss1,.ss2,.ss3,.ss4,.ss5,.ss6,#a00,#a01{line-height:12px;}
+#a00,#a01,.dji,.xxi,.xxk,ul,#wbb{height:16px;}
+.ss1,#a00:focus+#sel,#a01:focus+#se2,#sel:hover,#sel:active,#se2:hover,#se2:active{display:block;}
+.dji,.xxi,.xxk,#ia1,#wba,#wbb{line-height:16px;}
+.dji{width:21px;}
+#sel,#se2,#a00,#a01{width:115px;}
+#sel,#se2{max-height:240px;height:auto;}
+.scb,.scl{width:5px;}
+.poe,.po1,.dd0,.dd1,.ss2,.ss3,.ss4,.ss5,.ss6,#sg0,#sel,#se2,.scl,.scb{position:absolute;}
+.ss4{right:48px;}
+.ss5{right:32px;}
+.ss2{right:16px;}
+.ss3,.ss6,.scl{right:0px;}
+.ss6{cursor:nw-resize;text-align:right;width:12px}
+.ss6,.dd1,#sel,#se2{display:none;}
+.ss2,.ss3,.ss4,.ss5,.xxi{width:16px;}
+.ss2,.ss3,.ss4,.ss5,.poe,.po1{top:0px;}
+#qwe,.scl,.po1{height:100%;}
+#qwe,.dd1,.poe,.po1,.xxk,#wba{width:100%;}
+#qwe,#ia0,#ia1,#wba{position:fixed;}
+.dd1,.fnt,#qwe{cursor:default;}
+.dd0,.wbb,#sel,#se2{overflow:hidden;}
+#ia0,#ia1,.dji,.xxj,.ss2,.ss3,.ss4,.ss5,.wbb,.wb1{cursor:pointer;}
+.wbb{margin:0px 3px 0px 3px;padding:0px 3px 0px 3px;}
+.ss6,#wba,#ia1{bottom:0px;}
+.f00{white-space:nowrap;}
+</style><script type="text/javascript">
+function v1(k,x){
+	if(x[0]!==''){var o,j,n;
+		n=k==sel;
+		for(var i in x){
+			o=ib(k,'li',['class'],['xxj'],'');
+			ib(o,'span',['class'],['xxi'],'✘').onclick=function(){
+				var i=this.parentNode.parentNode;
+				if(i.id==='se2'){var j=this.nextElementSibling.title;localStorage.removeItem(j+'diy2');}
+				i.removeChild(this.parentNode);
+				uk(i);
+			};
+			j=ib(o,'span',['class','title'],['xxk',x[i]],x[i]);
+			j.onclick=function(){
+				var i=this.parentNode.parentNode.previousElementSibling;
+				i.value=this.title;
+				if(i.id==='a01'){if(confirm('確定開啟 '+i.value+' ?')){sv(4,2,i.value);location.href=location.href.split('?')[0]}i.value='';}
+			};
+			if(n)j.oncontextmenu=function(){return prompt('',gl(this.title))===0;};
+		}
+	}
+}
+function ib(i,j,k,m,l){
+	var o=i.insertBefore(document.createElement(j),null);
+	for(var t in k)if(k[t]!=='')o.setAttribute(k[t],m[t]);
+	if(l)o.innerHTML=l;
+	return o;
+}
+function cs(i){return '#sg0,#wet,#qwe,#ia0,#ia1,#wba{'+(wed?'-moz-user-select:-moz-none}.dd1{margin-top:-2px;}':'-webkit-user-select:none;}body::-webkit-scrollbar{background-color:'+i[5]+';width:5px;height:5px}body::-webkit-scrollbar-thumb:vertical,body::-webkit-scrollbar-thumb:horizontal{background-color:'+i[6]+';-webkit-border-radius:'+i[7]+';}')+'.xxj:hover,.wb1:hover,.wbb:hover,.dji:hover,.ss2:hover,.ss3:hover,.ss4:hover,.ss5:hover,.ss6:hover,.scb,#ia0:hover,#ia1:hover{background-color:'+i[6]+';color:'+i[5]+';}.ss1,.wbb,.wb1,#sel,#se2,#sg0,.scl,.scl:hover,body,#ia0,#ia1{background-color:'+i[5]+';color:'+i[6]+';}.dji,#sg0,.dd0,.scb,.scl,.wbb,.wb1,#ia0,#ia1{border-radius:'+i[7]+';}body{background:'+i[4]+'}input{color:'+i[6]+';background-color:transparent;}';}
+function ct(i,j){i.style.display='';j.style.display='none';}
+function wo(i,j){
+	var n ;
+	if(i>2){n=prompt('輸入網址.記得先儲存.有些不給插的會轉頁'+
+		'\n插到跑到前層不能關的.下面標籤右鍵'+
+		'\nustream的xxxxxxx是數字.播放器按分享<>可以看到.'+
+		'\n'+
+		'\nhttp://www.twitch.tv/xxxxxxx'+
+		'\nhttp://youtu.be/xxxxxxx'+
+		'\nhttps://www.youtube.com/watch?v=xxxxxxx'+
+		'\nhttp://www.hitbox.tv/xxxxxxx'+
+		'\nhttp://connectcast.tv/xxxxxxx'+
+		'\nhttp://vaughnlive.tv/xxxxxxx'+
+		'\nhttp://streamup.com/xxxxxxx'+
+		'\nhttp://www.ustream.tv/xxxxxxx'+
+		'\nhttp://www.ustream.tv/channel/xxxxxxx'+
+		'\nhttp://www.ustream.tv/embed/xxxxxxx'+
+		'\nhttps://livehouse.in/channel/xxxxxxx'+
+		'\nhttp://live.fc2.com/xxxxxxxxx/'+
+		'\nhttp://live.nicovideo.jp/watch/lvxxxxxxxxx'+
+		'\n','');
+	}else{
+		n=gl(a00.value.split(',')[0].replace(/\s/g,''));
+		i+=3;
+		if(j===2){open(n);return;}
+		if(n.replace('watch/','').replace('channel/','').split('/')[3]==='')return;
+	}
+	if(n){
+		n=nnn(i,n);
+		if(n[1]===''){alert('無');return;}
+		var o=(sv(2)||co(2)).split('<>');
+		for(var l=0;l<4;l++)o[l]=(o[l]<245?'245':o[l])+'px';
+		var k=i%3?['0px',o[2],o[3]]:[parseInt(o[2],10)+2+'px',o[0],o[1]];
+		j?open(n[1].replace('&wmode=opaque',''),'','height='+parseInt(k[2],10)+',width='+parseInt(k[1],10)):ine(i,k[0],'0px',n,k[1],k[2]);
+	}
+}
+function gl(i){
+	var k = i.split(':');
+	var j = ({'y':'youtu.be/','t':'twitch.tv/','h':'hitbox.tv/','c':'connectcast.tv/','v':'vaughnlive.tv/','u':'ustream.tv/channel/','s':'streamup.com/','l':'livehouse.in/channel/','n':'nicovideo.jp/watch/','f':'live.fc2.com/'})[k[0].toLowerCase()];
+	return 'http://'+(j?(j+k[1]).replace('nicovideo.jp/watch/lv','live.nicovideo.jp/watch/lv'):('twitch.tv/'+k[0]));
+}
+function sv(i,j,k){
+	var l='diy2,list,bg2,list2,a'.split(',');
+	i=sav?sav+l[i]:l[i];
+	if(!j)return localStorage[i];
+	j===1?localStorage.removeItem(i):localStorage[i]=k;
+	console.log(k);
+}
+function uk(o){
+	var g=o.children.length;
+	o.style.display='block';
+	sbt(o,o.children[0].children[0].offsetTop);
+	o.style.display='';
+	var j=[];
+	for(var i=1;i<g;i++){j=j.concat(o.children[i].children[1].title);}
+	sv(o.id==='sel'?1:3,2,j);
+}
+function sk(){
+	var o=wet.children;
+	var k=sg0.style;
+	k=[k.left,k.top,0,wba.style.display];
+	for(var i=1;i<o.length;i++){
+			var j=[o[i].style,o[i].children[1].children[0].style,o[i].children[0]];
+			var c=o[i].getAttribute('onmousedown').replace('gef(this,','').replace(');','');
+			k=k.concat(c,j[0].left,j[0].top,parseInt(c,10)>2?o[i].children[1].children[0].src.split('&')[0]:o[i].children[0].children[0].innerHTML,j[1].width,j[1].height,j[2].style.display?1:'',j[2].children[3].innerHTML==='⊜'?1:'','');
+	}
+	sv(0,2,k);
+	sav?sav=null:alert('已儲存');
+}
+function rk(i){
+
+	if(i===9){
+		if(sv(3)){var o=sv(3).split(',');var s='';for(var j in o)s=s+localStorage[o[j]+'diy2']+';'}
+		var k=prompt('備份-全選>複製>取消\n讀取-全選>貼上>確定',JSON.stringify([[sv(0)||''],[sv(1)||''],[sv(2)||''],[sv(3)||''],[s||'']]));
+		if(k){
+			k=JSON.parse(k);
+			localStorage.clear();
+			k[0][0]?sv(0,2,k[0]):'';
+			k[1][0]?sv(1,2,k[1]):'';
+			k[2][0]?sv(2,2,k[2]):'';
+			if(k[3][0]){sv(3,2,k[3]);o=k[3][0].split(',');for(var l=0;l<o.length;l++)localStorage[o[l]+'diy2']=k[4][0].split(';')[l];}
+			location.href=location.href.split('?')[0];
+		}
+		return;
+	}
+	if(confirm('確定刪除?')){
+		if(i===3){var o=(sv(3)||'').split(',');for(var l in o)localStorage.removeItem(o[l]+'diy2');}
+		sv(i,1);
+		i%2===1?rr(i):(i?sds.innerHTML=cs(co(2).split('<>')):location.href=location.href.split('?')[0]);
+	}
+}
+function md(obj,e,g){
+	var i,s,k,_x,_y,x0,y0;
+	i=g?obj.previousSibling.previousSibling:obj.parentNode.parentNode;
+	s=g?[245,'width','height',i.offsetWidth,i.offsetHeight,i.nextSibling.className==='poe',245]:[0,'left','top',i.offsetLeft,i.offsetTop,!1,0];
+	if(s[5]){
+		k=obj.parentNode.parentNode.style;
+		k.background='rgba(0,0,0,0.5)';
+		k.border='#fff 1px dashed';
+	}else{
+		k=i.style;
+	}
+	x0=s[3];_x=e.pageX-x0;
+	y0=s[4];_y=e.pageY-y0;
+	qwe.style.display='';
+	addEventListener('mousemove',mm,!1);
+	addEventListener('mouseup',mu,!1);
+	function mm(e){
+		x0=e.pageX-_x;if(x0<s[0])x0=s[0];k[s[1]]=x0+'px';
+		y0=e.pageY-_y;if(y0<s[6])y0=s[6];k[s[2]]=y0+'px';
+	}
+	function mu(e){
+		removeEventListener('mousemove',mm,!1);
+		removeEventListener('mouseup',mu,!1);
+		qwe.style.display='none';
+		if(g){obj.title=x0+','+y0;
+			if(s[5]){
+				obj.previousSibling.style.height=parseInt(y0,10)-28+'px';
+				i.style[s[1]]=x0+'px';k[s[1]]='';
+				i.style[s[2]]=y0+'px';k[s[2]]='';
+				k.border='';k.background='';
+			}
+		}
+	}
+}
+function gef(obj,z){
+	if(obj.style.zIndex!==index){
+		index++;obj.style.zIndex=index;
+		if(bj){
+			if(bj.style.display==='none'&&!bj.parentNode.style.visibility)bj.style.display='';
+			if(z%3){var o=obj.children[1].children[1];o.style.display='none';bj=o;}
+		}
+	}
+}
+function min(obj){
+	var v=obj.parentNode;
+	var i=v.nextSibling.style;
+	var k=i.visibility?['','','','','⊝','']:['0px','hidden','relative','block','⊚',v.nextSibling.children[0].style.width];
+	i.height=k[0];
+	i.visibility=k[1];
+	i=v.style;
+	i.width=k[5];
+	i.position=k[2];
+	i.display=k[3];
+	obj.innerHTML=k[4];
+	if(obj.parentNode.nextSibling.childNodes[1].style.top){i.position='relative';i.display='block';}
+}
+function clx(obj){
+	var i=obj.parentNode.nextSibling.childNodes[1].style;
+	var j=i.display?['','⊘']:['none','⊜'];
+	i.display=j[0];
+	obj.innerHTML=j[1];
+}
+function idd(o,k){for(var i in o)if(o[i]===k)return i;}
+function ine(i,l,t,n,w,h){
+	var f=i%3>0;
+	var o=[ib(wet,'div',['class','style','onmousedown'],['dd0','left:'+l+';top:'+t+';','gef(this,'+i+');'])];
+	var j=f?[';display:none','po1','#']:['height:'+(parseInt(h,10)-28)+'px','poe','▶'];
+	o[1]=ib(o[0],'div',['class'],['dd1'],'');
+	ib(o[1],'span',['class','onmousedown'],['ss1','md(this,event);'],n[0]);
+	ib(o[1],'span',['class','onclick'],['ss2','min(this);'],'⊝');
+	ib(o[1],'span',['class'],['ss3'],'⊗').onclick=function(){var i=this.parentNode.parentNode;wba.removeChild(wba.children[idd(wet.children,i)]);wet.removeChild(i);};
+	if(!f)ib(o[1],'span',['class','onclick','title'],['ss4','clx(this);','防點'],'⊘');
+	ib(o[1],'span',['class','title'],['ss5','重新整理'],'⊛').onclick=function(){var i=this.parentNode.nextSibling.children[0];i.src=i.src};
+	o[1]=ib(o[0],'div');
+	//(n[1].replace('live.fc2.com','').replace('nicovideo.jp','')!==n[1])?ib(o[1],'object',['type','wmode','allowfullscreen','style','data'],['application/x-shockwave-flash','opaque','','width:'+w+';height:'+h+';',n[1]]):
+	ib(o[1],'iframe',['frameborder','scrolling','allowfullscreen','style','src'],['0','no','','width:'+w+';height:'+h+';',n[1]]);
+	o[2]=ib(o[1],'div',['class','style'],[j[1],j[0]],'');
+	o[2].onmousedown=function(){return !1};
+	ib(o[1],'span',['class','onmousedown','title'],['ss6','md(this,event,1);',parseInt(w,10)+','+parseInt(h,10)],'⋌');
+	o[1]=ib(wba,'li',['class'],['wbb'],j[2]+n[0]);
+	o[1].onclick=function(){wet.children[idd(wba.children,this)].onmousedown();};
+	o[1].oncontextmenu=function(e){e.preventDefault();var i=wet.children[idd(wba.children,this)];if(!i.children[1].style.visibility){var j=i.children[0].style;j.position=j.position?'':'relative';i.style.overflow=j.position?'visible':'';j.display=j.position?'block':'';i.children[1].children[1].style.top=j.position?'12px':'';i.children[1].children[2].style.right=j.position?'-12px':'';}return !1;};
+	if(f&&!bj)bj=o[2];
+	gef(o[0],i);
+}
+function nnn(k,j){
+	if(k>2){
+		var o=j;
+		j=j.replace('https://','').replace('http://','').replace('.be/','be/').replace('.in/','/').replace('.jp/','/').replace('.tv/','/').replace('.com/','/').split('&')[0].split('#')[0].replace('player.twitch/?channel=','twitch');
+		var i=j.split('/')[0].split('.');i=i[1]||i[0];
+		if('youtube'===i){
+			i=j.replace('watch?v=','').replace('embed/','').split('/')[1].split('?')[0];
+			j=k===4?[i,'https://www.youtube.com/live_chat?v='+i+'&embed_domain=']:[i,'https://www.youtube.com/embed/'+i+''];
+		}else if('hitbox'===i){
+			i=j.replace('embedchat/','').replace('embed/','').split('/')[1].split('?')[0];
+			j=k===4?[i,'http://www.hitbox.tv/embedchat/'+i+'?autoconnect=true']:[i,'http://www.hitbox.tv/embed/'+i+'?autoplay=true&wmode=opaque'];
+		}else if('connectcast'===i){
+			i=j.replace('chat/','').replace('embed/','').split('/')[1].split('?')[0];
+			j=k===4?[i,'http://connectcast.tv/chat/embed/'+i]:[i,'http://connectcast.tv/embed/'+i+'?autoplay=true&wmode=opaque'];
+		}else if('vaughnlive'===i){
+			i=j.replace('popout/chat/','').replace('embed/video/','').split('/')[1].split('?')[0];
+			j=k===4?[i,'http://vaughnlive.tv/popout/chat/'+i]:[i,'http://vaughnlive.tv/embed/video/'+i+'?viewers=true&autoplay=true&wmode=opaque'];
+		}else if('ustream'===i){
+			i=j.replace('socialstream/','').replace('embed/','').replace('channel/','').split('/')[1].split('?')[0];
+			j=k===4?[i,'http://www.ustream.tv/socialstream/'+i]:[i,'http://www.ustream.tv/embed/'+i+'?v=3&autoplay=true&wmode=opaque'];
+		}else if('twitch'===i){
+
+			i=j.split('/')[1].split('?')[0];
+
+			var bw=document.getElementById('bw'); 
+	        if(bw.checked) { 	  
+		    j=k===4?[i,'https://www.twitch.tv/embed/'+i+'/chat?darkpopout&parent=safir927.com&parent=diy.safir927.com']:[i,'https://player.twitch.tv/?channel='+i+'&autoplay=true&wmode=opaque&parent=safir927.com&parent=diy.safir927.com'];
+	    
+		    }
+		    else{
+		    j=k===4?[i,'https://www.twitch.tv/embed/'+i+'/chat?darkpopout&parent=safir927.com&parent=diy.safir927.com']:[i,'https://player.twitch.tv/?channel='+i+'&autoplay=true&wmode=opaque&parent=safir927.com&parent=diy.safir927.com'];
+ 
+		    } 
+		}else if('streamup'===i){
+			i=j.replace('rooms/','').replace('plugins/video/show','').split('/')[1].split('?')[0];
+			j=k==4?[i,'']:[i,'http://streamup.com/rooms/'+i+'/plugins/video/show?autoplayAudio=true&wmode=opaque'];
+		}else if('livehouse'===i){
+			i=j.replace('embed/','').replace('channel/','').split('/')[1].split('?')[0];
+			j=k==4?[i,'']:[i,'http://livehouse.in/embed/channel/'+i+'?'];
+		}else if('nicovideo'===i){
+			i=j.replace('swf/player/nicoplayer.swf?v=','').replace('nicoliveplayer.swf?v=','').replace('watch/','').split('/')[1].split('?')[0];
+			j=k===4?[i,'']:[i,(i.slice(0,2)==='lv'?'http://live.nicovideo.jp/nicoliveplayer.swf?v=':'http://www.nicovideo.jp/swf/player/nicoplayer.swf?v=')+i+'&language=zh-tw&languagecode=zh-tw'];
+		}else if('fc2'===i){
+			i=j.replace('swf2/out_player.swf?channelid=','').replace('embedPlayer/?id=','').split('/')[1].split('?')[0];
+			j=k===4?[i,'']:[i,'http://live.fc2.com/swf2/out_player.swf?channelid='+i+'&lang=tw&adultaccess=1&autoplay=1'];
+		}else{
+			j=['　',o];
+		}
+	}else{
+		j=[j,'http://www.twitch.tv/'+j+(k===1?'/chat':'/embed?autoplay=true&wmode=opaque')];
+	}
+	return j;
+}
+function ol(){
+
+	index='0';bj=0;bi=0;sav=null;
+	var i,j,k=location.href,o=k.substring(k.indexOf('?')+1,k.length).split('&');k=[];
+	for(i=0;i<o.length;i++){j=o[i];if(j!=='')k[j.substring(0,j.indexOf('=')).toLowerCase()]=j.substring(j.indexOf('=')+1,j.length);}
+	wed=document.body.style.MozUserSelect!==undefined;
+	o=co(2).split('<>');
+	if(sv(2)){j=sv(2).replace(/\|/ig,'<>').split('<>');for(i in o)o[i]=j[i]||o[i];}
+	ib(document.head,'style',['id','type'],['sds','text/css'],cs(o));
+	j='a00,a01,sel,se2,qwe,ia0,ia1,sg0,sds,wba,wet'.split(',');
+	for(i in j){this[j[i]]=document.getElementById(j[i]);}
+	rr(3);rr(1);
+	o=(localStorage[(sv(4)||'')+'diy2']||'0px,0px,,').split(',');
+
+ 	for(var oIndex = 0 ; oIndex < o.length ; oIndex++){ o[oIndex] = o[oIndex].replace("www.twitch.tv/embed/" , "www.twitch.tv/") }
+	j=sg0.style;j.left=o[0];j.top=o[1];
+	if(o[3])ct(ia1,wba);
+	if(k.chat||k.cid){
+		if(k.cid){a00.value=k.cid;iu();wo(1);wo(0);if(wet.children[2])wet.children[1].style.left=parseInt(getComputedStyle(wet.children[2]).width,10)+4+parseInt(getComputedStyle(wet.children[1]).width,10)+'px'}
+		if(k.chat){a00.value=k.chat;iu();wo(1);}
+		a00.value='';ct(ia0,sg0);
+	}else{
+		console.log(parseInt(o[4],10));
+		for(i=4;i<o.length;i+=9){k=parseInt(o[i],10);ine(k,o[i+1],o[i+2],nnn(k,o[i+3]),o[i+4],o[i+5]);if(o[i+6]||o[i+7]){j=wet.lastChild.childNodes[0].childNodes;o[i+6]?min(j[1]):'';o[i+7]?clx(j[3]):'';}}
+	}
+	sv(4,1);
+	a00.addEventListener('input',iu,!1);
+	if(wed){
+		o=function(e){sbt(this,this.children[0].children[0].offsetTop+16*((e.detail>0)?1:-1));e.preventDefault();};
+		sel.addEventListener('DOMMouseScroll',o,!1);se2.addEventListener('DOMMouseScroll',o,!1);
+	}else{
+		sel.onmousewheel=function(e){sbt(this,this.children[0].children[0].offsetTop+16*((e.wheelDelta<0)?1:-1));return !1;};
+		se2.onmousewheel=sel.onmousewheel;
+	}
+	sel.children[0].onmousedown=function(e){
+		var _y=e.pageY-this.children[0].offsetTop;
+		bi=this.parentElement;
+		bi.style.display='block';
+		addEventListener('mousemove',mm,!1);
+		addEventListener('mouseup',mu,!1);
+		function mm(e){sbt(bi,e.pageY-_y);}
+		function mu(e){
+			bi.style.display='';bi=null;
+			removeEventListener('mousemove',mm,!1);
+			removeEventListener('mouseup',mu,!1);
+		}
+	};
+	se2.children[0].onmousedown=sel.children[0].onmousedown;
+	addEventListener('DOMNodeInserted',function(e){var i=e.target;if(i.src)i.parentNode.removeChild(i)},!1);
+}
+function iu(){
+	var j=a00.selectionEnd;
+	var i=a00.value.split('#')[0].split('&')[0].replace('https://','').replace('http://','').replace('.jp/watch','').replace('.tv/embed/','/').replace('.tv/channel/','/').replace('.in/channel/','/').replace('watch?v=','').replace('.net/twitch','').replace('.com/jtv','').replace('.tv/','/').replace('.com/','/').replace('.be/','be/').split('?')[0].split('/');
+	var o=({'youtube':'Y','twitch':'T','hitbox':'H','connectcast':'C','vaughnlive':'V','ustream':'U','streamup':'S','nicovideo':'N','fc2':'F','livehouse':'L'})[(i[0].split('.')[1]||i[0]).toLowerCase()];
+	a00.value=(o?(o+':'):'')+(i[1]||i[0]);
+	a00.selectionEnd=j;
+}
+function co(i){
+	if(i===3){var j='神經病院';localStorage[j+'diy2']='0px,0px,0,,1,0px,0px,safir927,300px,567px,,,';return j;}
+	if(i===2){var j=Math.ceil(innerHeight*0.7);return innerWidth-604+'<>'+j+'<>300<>'+j+'<>url(http://666kb.com/i/c1felfp6li79w6msn.jpg)<>rgba(0,0,0,0.8)<>rgba(255,255,255,0.9)<>6px'}
+	if(i===1)return 'T:safir927';
+}
+function rr(i){var j=i===3?se2:sel;while(j.children[1]){j.removeChild(j.children[1])}v1(j,(sv(i)||co(i)).split(','));sbt(j,0);}
+function sbt(s,i){
+	var o=s.children.length*16-16;
+	var cl=s.children[0];
+	if(o<256){
+		if(o>0)cl.nextElementSibling.style.marginTop='0px';
+		cl.style.display='none';
+	}else{
+		cl.style.display='';
+		var cb=cl.children[0];
+		var k=o-240,j=240-k;
+		if(j<16)j=16;
+		cb.style.height=j+'px';
+		j=240-j;
+		if(i>j)i=j;
+		if(i<0)i=0;
+		cb.style.top=i+'px';
+		cl.nextElementSibling.style.marginTop=-i*k/j+'px';
+	}
+}
+onload=function(){document.head?ol():document.body.innerHTML='';};
+</script></head>
+<body>
+	<div id="ia">
+		<div id="ia0" onclick="ct(sg0,ia0);" style="display:none;" title="T:=Twitch,Y:=Youtube,H:=Hitbox,C:=Connectcast,V:=Vaughnlive,S:=Streamup,U:=Ustream,F:=Fc2,N:=Niconico,L:=Livehouse">*</div>
+		<div id="ia1" style="display:none;" onclick="ct(wba,ia1);" title="重疊視窗切換用">&gt;</div>
+	</div>
+	<div id="qwe" style="display:none;"></div>
+	<div id="sg0">
+		<ul>
+			<li class="dji" onmousedown="md(this,event);" title="移動用">∴</li>
+			<li class="dji" oncontextmenu="rk(9);return !1;" onclick="if(confirm('確定刪除?')){localStorage.clear();location.href=location.href.split('?')[0];}" title="左鍵刪除全紀錄&#10;右鍵備份或讀取">✘</li>
+			<li class="dji" oncontextmenu="rk(2);return !1;" onclick="var i=prompt('▶寬<>▶高<>＃寬<>＃高<>背景<>色1<>色2<>圓角',sv(2)||co(2));if(i){i=i.split('<>');var k=co(2).split('<>');for(var j in k)k[j]=i[j]||k[j];sds.innerHTML=cs(k);sv(2,2,k.join('<>'));}" title="左鍵修改設定&#10;右鍵刪除設定">▩</li>
+			<li class="dji" oncontextmenu="rk(0);return !1;" onclick="sk();" title="左鍵儲存視窗狀態&#10;右鍵刪除視窗狀態">✍</li>
+			<li class="dji" oncontextmenu="rk(1);return !1;" onclick="v1(sel,a00.value.replace(/\s/g,'').split(','));uk(sel);" title="左鍵儲存ID至ID列表-兩個以上id1,id2,....&#10;右鍵刪除ID列表">✚</li>
+			<li class="dji" oncontextmenu="rk(3);return !1;" onclick="var i=a01.value.replace(/\s/g,'');if(i!==''){if(!localStorage[i+'diy2']){v1(se2,[i]);uk(se2)}sav=i;sk();a01.value='';}" title="左鍵儲存視窗狀態至--列表&#10;右鍵刪除--列表">✍</li>
+			<li class="dji" onclick="ct(ia0,sg0);">✖</li>
+		</ul>
+		<ul>
+			<li class="dji" onclick="wo(0);" title="插入實況(選單)">▶</li>
+			<li class="dji" onclick="wo(1);" title="插入聊天室(選單)">＃</li>
+			<li class="dji" onclick="wo(1,1);" title="彈出聊天室(選單)">❐</li>
+			<li class="dji" onclick="wo(0,1);" title="彈出實況(選單)">❐</li>
+			<li class="dji" onclick="wo(1,2)" title="前往頻道(選單)">۩</li>
+			<li class="dji" onclick="wo(3);" title="插入實況(網址)">▶</li>
+			<li class="dji" onclick="wo(4);" title="插入聊天室(網址)">＃</li>
+		</ul>
+		<ul>
+			<li class="fnt" onclick="a00.value='';" title="點我清除ID欄">&nbsp;ID:</li>
+			<li class= "f00">
+				<input id="a00" type="text" title="輸入ID或貼上頻道網址">
+				<ul id="sel"><li class="scl"><span class="scb"></span></li></ul>
+			</li>
+			<li>
+				<input id="bw"type="checkbox" title="打勾為白不打勾為黑">
+			</li>
+		</ul>
+		<ul style="height:20px">
+			<li class="fnt">&nbsp;--:</li>
+			<li class= "f00">
+				<input id="a01" type="text" title="輸入名稱">
+				<ul id="se2"><li class="scl"><span class="scb"></span></li></ul>
+			</li>
+		</ul>
+	</div>
+	<div id="wet"><span></span></div>
+	<ul id="wba"><li class="wb1" onclick="ct(ia1,wba);">&lt;</li></ul>
+<iframe sandbox="allow-storage-access-by-user-activation
+                 allow-scripts
+                 allow-same-origin
+		 allow-modals">
+</iframe><script defer src="https://static.cloudflareinsights.com/beacon.min.js/vcd15cbe7772f49c399c6a5babf22c1241717689176015" integrity="sha512-ZpsOmlRQV6y907TI0dKBHq9Md29nnaEIPlkf84rnaERnq6zvWvPUqr2ft8M1aS28oN72PdrCzSjY4U6VaAw1EQ==" data-cf-beacon='{"version":"2024.11.0","token":"1f8f0ce7e6b149a39528404263cbc6b7","r":1,"server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+</body></html>
